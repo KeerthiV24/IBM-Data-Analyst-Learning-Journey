@@ -5,7 +5,7 @@ Welcome to my IBM Data Analyst Professional Certificate learning journey on Cour
 I am building practical skills in **Data Analytics, SQL, Python, Microsoft Excel, Data Cleaning, Statistics, and Data Visualization** through structured learning and hands-on practice.
 
 This repository documents my daily learning progress, important concepts, practical exercises, and achievements as I work towards becoming a Data Analyst.
-              
+
 ## 🎯 Learning Goals
 
 - Build strong foundations in Data Analytics.
@@ -33,8 +33,10 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 11 | Introduction to Data Visualization, Excel Shortcuts, Chart Types, Data Storytelling & Pivot Tables | ✅ Completed |
 | Day 12 | Excel Charts, PivotCharts, Advanced Data Visualization & Dashboard Creation | ✅ Completed |
 | Day 13 | Introduction to IBM Cognos Analytics, Data Modelling, Data Exploration & Dashboard Creation | ✅ Completed |
+| Day 14 | Car Sales Analysis Project – Excel Visualizations, Cognos Dashboard & Final Project Assessment | ✅ Completed |
+| Day 15 | Introduction to Python, Python Applications, Data Science Libraries & Jupyter Notebook | ✅ Completed |
 
-**Total Learning Days Completed: 13**
+**Total Learning Days Completed: 15**
 
 More daily learning updates will be added continuously.
 
@@ -43,19 +45,20 @@ More daily learning updates will be added continuously.
 | Details | Progress |
 |---|---:|
 | Total Courses | 11 |
-| Completed Courses | 2 |
+| Completed Courses | 3 |
 | Courses In Progress | 1 |
-| Remaining Courses | 8 |
-| Certificate Progress | 18.18% |
+| Remaining Courses | 7 |
+| Certificate Progress | 27.27% |
 
 ### Completed Courses
 
 - ✅ Course 01 – Data Analytics Foundations: Turn Data into Insights
 - ✅ Course 02 – Excel for Data Analysis: Essential Skills & Techniques
+- ✅ Course 03 – Data Visualization and Dashboards with Excel and Cognos
 
 ### Current Course
 
-- 🔄 Course 03 – Data Visualization and Dashboards with Excel and Cognos
+- 🔄 Course 04 – Python for Data Science & AI: Hands-on Development
 
 **Course 01 Achievement:**
 - Completed nine graded quizzes.
@@ -66,6 +69,12 @@ More daily learning updates will be added continuously.
 - Completed six graded quizzes.
 - Completed the AI-graded final project.
 - Final project score: 84.62%.
+
+**Course 03 Achievement:**
+- Worked on the final project: Analysing Car Sales and Profits for Each Dealer.
+- Practised Excel visualizations and dashboard development.
+- Final project assessment score: 72% (18/25).
+- Result: Passed.
 
 ## 🛠️ Skills & Technologies
 
