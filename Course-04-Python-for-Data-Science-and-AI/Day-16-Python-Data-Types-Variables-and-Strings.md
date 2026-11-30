@@ -7,7 +7,7 @@
 ## 🎯 Topics Covered
 
 ### 1. Python Data Types
-
+   
 Learned about the basic Python data types:
 
 - **Integer (`int`):** Stores whole numbers.
