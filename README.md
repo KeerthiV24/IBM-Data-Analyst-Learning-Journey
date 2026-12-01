@@ -4,7 +4,7 @@ Welcome to my IBM Data Analyst Professional Certificate learning journey on Cour
 
 I am building practical skills in **Data Analytics, SQL, Python, Microsoft Excel, Data Cleaning, Statistics, and Data Visualization** through structured learning and hands-on practice.
 
-This repository documents my daily learning progress, important concepts, practical exercises, and achievements as I work towards becoming a Data Analyst.
+This repository documents my daily learning progress, important concepts, practical exercises, Jupyter Notebook practice, and achievements as I work towards becoming a Data Analyst.
 
 ## 🎯 Learning Goals
 
@@ -35,8 +35,12 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 13 | Introduction to IBM Cognos Analytics, Data Modelling, Data Exploration & Dashboard Creation | ✅ Completed |
 | Day 14 | Car Sales Analysis Project – Excel Visualizations, Cognos Dashboard & Final Project Assessment | ✅ Completed |
 | Day 15 | Introduction to Python, Python Applications, Data Science Libraries & Jupyter Notebook | ✅ Completed |
+| Day 16 | Python Data Types, Variables, Expressions & String Operations | ✅ Completed |
+| Day 17 | Python Lists, List Methods, Indexing, Slicing & Tuples | ✅ Completed |
+| Day 18 | Python Dictionaries and Sets | ✅ Completed |
+| Day 19 | Practical Python Exercises – Data Types, Lists & Tuples Using Jupyter Notebook | ✅ Completed |
 
-**Total Learning Days Completed: 15**
+**Total Learning Days Completed: 19**
 
 More daily learning updates will be added continuously.
 
@@ -76,6 +80,14 @@ More daily learning updates will be added continuously.
 - Final project assessment score: 72% (18/25).
 - Result: Passed.
 
+**Course 04 Learning Progress:**
+- Learned Python fundamentals and applications in Data Science and AI.
+- Explored Python data types, variables and expressions.
+- Practised string operations and string methods.
+- Learned lists, tuples, dictionaries and sets.
+- Practised Python programming using Jupyter Notebook.
+- Uploaded practical Python notebooks to GitHub.
+
 ## 🛠️ Skills & Technologies
 
 **Data Analysis**
@@ -99,8 +111,12 @@ More daily learning updates will be added continuously.
 
 **Programming & Databases**
 - SQL
-- Python
-- Pandas and NumPy
+- Python Fundamentals
+- Python Data Types and Variables
+- String Operations
+- Lists and Tuples
+- Dictionaries and Sets
+- Pandas and NumPy – Learning
 - DBMS and RDBMS
 - NoSQL Fundamentals
 
