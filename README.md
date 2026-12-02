@@ -39,8 +39,9 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 17 | Python Lists, List Methods, Indexing, Slicing & Tuples | ✅ Completed |
 | Day 18 | Python Dictionaries and Sets | ✅ Completed |
 | Day 19 | Practical Python Exercises – Data Types, Lists & Tuples Using Jupyter Notebook | ✅ Completed |
+| Day 20 | Python Exception Handling, Common Exceptions, Try-Except, Functions, Parameters, Return Statements, Variable Scope & Loops with Functions | ✅ Completed |
 
-**Total Learning Days Completed: 19**
+**Total Learning Days Completed: 20**
 
 More daily learning updates will be added continuously.
 
@@ -86,6 +87,12 @@ More daily learning updates will be added continuously.
 - Practised string operations and string methods.
 - Learned lists, tuples, dictionaries and sets.
 - Practised Python programming using Jupyter Notebook.
+- Learned Python exception handling and common exceptions.
+- Practised handling exceptions using try-except blocks.
+- Learned built-in and user-defined functions.
+- Practised function parameters, arguments, docstrings and return statements.
+- Understood global and local variable scope.
+- Practised using functions with loops and modifying lists using functions.
 - Uploaded practical Python notebooks to GitHub.
 
 ## 🛠️ Skills & Technologies
@@ -116,6 +123,8 @@ More daily learning updates will be added continuously.
 - String Operations
 - Lists and Tuples
 - Dictionaries and Sets
+- Exception Handling
+- Python Functions and Variable Scope
 - Pandas and NumPy – Learning
 - DBMS and RDBMS
 - NoSQL Fundamentals
