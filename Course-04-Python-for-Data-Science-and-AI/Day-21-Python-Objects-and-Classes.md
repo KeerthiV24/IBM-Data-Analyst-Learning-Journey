@@ -82,6 +82,6 @@ Studied a practical Python example using a `Car` class.
 - Create and interact with multiple objects.
 - Apply object-oriented concepts through real-world examples.
 
-**Status:** Completed
+**Status:** Completed                      
 
 Continuing my IBM Data Analyst learning journey by strengthening my Python programming fundamentals and exploring Object-Oriented Programming concepts.
