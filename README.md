@@ -41,10 +41,11 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 19 | Practical Python Exercises – Data Types, Lists & Tuples Using Jupyter Notebook | ✅ Completed |
 | Day 20 | Python Exception Handling, Common Exceptions, Try-Except, Functions, Parameters, Return Statements, Variable Scope & Loops with Functions | ✅ Completed |
 | Day 21 | Python Objects, Classes, Constructors, Attributes, Methods, `self` Keyword & Object Instantiation | ✅ Completed |
+| Day 22 | Python File Handling, Reading and Writing Files, Pandas Data Loading and Saving, NumPy 1D Arrays, Indexing, Slicing & Vector Operations | ✅ Completed |
+
+**Total Learning Days Completed: 22**
 
 **Total Learning Days Completed: 21**
-
-**Total Learning Days Completed: 20**
 
 More daily learning updates will be added continuously.
 
