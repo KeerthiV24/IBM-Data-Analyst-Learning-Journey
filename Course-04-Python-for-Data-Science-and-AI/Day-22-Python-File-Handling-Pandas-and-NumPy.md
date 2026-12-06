@@ -5,7 +5,7 @@
 
 ## Topics Covered
 
-### 1. Reading Files in Python
+### 1. Reading Files in Python                         
 
 - Learned how to open files using Python's `open()` function.
 - Understood file paths and file modes.
