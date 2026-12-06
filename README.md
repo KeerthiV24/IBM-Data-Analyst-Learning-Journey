@@ -7,7 +7,7 @@ I am building practical skills in **Data Analytics, SQL, Python, Microsoft Excel
 This repository documents my daily learning progress, important concepts, practical exercises, Jupyter Notebook practice, and achievements as I work towards becoming a Data Analyst.
 
 ## 🎯 Learning Goals
-
+                             
 - Build strong foundations in Data Analytics.
 - Develop SQL and Python programming skills.
 - Improve Microsoft Excel skills.
