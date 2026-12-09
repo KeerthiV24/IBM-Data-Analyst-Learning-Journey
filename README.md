@@ -42,10 +42,10 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 20 | Python Exception Handling, Common Exceptions, Try-Except, Functions, Parameters, Return Statements, Variable Scope & Loops with Functions | ✅ Completed |
 | Day 21 | Python Objects, Classes, Constructors, Attributes, Methods, `self` Keyword & Object Instantiation | ✅ Completed |
 | Day 22 | Python File Handling, Reading and Writing Files, Pandas Data Loading and Saving, NumPy 1D Arrays, Indexing, Slicing & Vector Operations | ✅ Completed |
+| Day 23 | NumPy Fundamentals, 1D and 2D Arrays, Vector Mathematics, Matrix Operations, Dot Product, Array Reshaping & Transposition | ✅ Completed |
 
-**Total Learning Days Completed: 22**
+**Total Learning Days Completed: 23**
 
-**Total Learning Days Completed: 21**
 
 More daily learning updates will be added continuously.
 
@@ -86,18 +86,13 @@ More daily learning updates will be added continuously.
 - Result: Passed.
 
 **Course 04 Learning Progress:**
-- Learned Python fundamentals and applications in Data Science and AI.
-- Explored Python data types, variables and expressions.
-- Practised string operations and string methods.
-- Learned lists, tuples, dictionaries and sets.
-- Practised Python programming using Jupyter Notebook.
-- Learned Python exception handling and common exceptions.
-- Practised handling exceptions using try-except blocks.
-- Learned built-in and user-defined functions.
-- Practised function parameters, arguments, docstrings and return statements.
-- Understood global and local variable scope.
-- Practised using functions with loops and modifying lists using functions.
-- Uploaded practical Python notebooks to GitHub.
+- Learned NumPy fundamentals and numerical computing.
+- Practised creating 1D and 2D NumPy arrays.
+- Explored array attributes, indexing and slicing.
+- Practised vector addition, subtraction and multiplication.
+- Learned scalar arithmetic and element-wise operations.
+- Understood matrix multiplication and dot products.
+- Practised NumPy mathematical functions, reshaping and transposition.
 
 ## 🛠️ Skills & Technologies
 
@@ -132,6 +127,10 @@ More daily learning updates will be added continuously.
 - Pandas and NumPy – Learning
 - DBMS and RDBMS
 - NoSQL Fundamentals
+- NumPy Arrays
+- Vector and Matrix Mathematics
+- NumPy Array Operations
+- Matrix Multiplication and Dot Product
 
 **Data Analytics Concepts**
 - ETL and Data Warehousing
