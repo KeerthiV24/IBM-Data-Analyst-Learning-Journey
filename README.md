@@ -43,8 +43,9 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 21 | Python Objects, Classes, Constructors, Attributes, Methods, `self` Keyword & Object Instantiation | ✅ Completed |
 | Day 22 | Python File Handling, Reading and Writing Files, Pandas Data Loading and Saving, NumPy 1D Arrays, Indexing, Slicing & Vector Operations | ✅ Completed |
 | Day 23 | NumPy Fundamentals, 1D and 2D Arrays, Vector Mathematics, Matrix Operations, Dot Product, Array Reshaping & Transposition | ✅ Completed |
+| Day 24 | API Fundamentals, Web Scraping, HTTP Requests, HTML Basics, DOM Structure, BeautifulSoup & Pandas read_html() | ✅ Completed |
 
-**Total Learning Days Completed: 23**
+**Total Learning Days Completed: 24**
 
 
 More daily learning updates will be added continuously.
@@ -86,13 +87,14 @@ More daily learning updates will be added continuously.
 - Result: Passed.
 
 **Course 04 Learning Progress:**
-- Learned NumPy fundamentals and numerical computing.
-- Practised creating 1D and 2D NumPy arrays.
-- Explored array attributes, indexing and slicing.
-- Practised vector addition, subtraction and multiplication.
-- Learned scalar arithmetic and element-wise operations.
-- Understood matrix multiplication and dot products.
-- Practised NumPy mathematical functions, reshaping and transposition.
+- Learned API fundamentals and real-world applications.
+- Studied web scraping concepts and the HTTP request process.
+- Explored HTML tags, attributes and document structure.
+- Learned HTML document trees and parent-child relationships.
+- Studied HTML tables and their structure.
+- Explored Requests and BeautifulSoup for webpage retrieval and HTML parsing.
+- Learned how Pandas read_html() extracts tables from webpages.
+- Understood responsible web scraping practices.
 
 ## 🛠️ Skills & Technologies
 
@@ -102,6 +104,11 @@ More daily learning updates will be added continuously.
 - Data Mining Fundamentals
 - Data Visualization
 - Data Preparation
+- API Fundamentals
+- Web Scraping Concepts
+- HTML Basics
+- BeautifulSoup Fundamentals
+- Pandas HTML Table Extraction
 
 **Microsoft Excel**
 - Excel Formulas and Functions
