@@ -4,7 +4,7 @@
 
 ## Topics Covered
 
-### 1. Introduction to APIs
+### 1. Introduction to APIs                 
 
 - Learned what APIs (Application Programming Interfaces) are.
 - Understood how APIs allow different software applications to communicate.
