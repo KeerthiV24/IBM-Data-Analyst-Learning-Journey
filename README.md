@@ -44,8 +44,10 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 22 | Python File Handling, Reading and Writing Files, Pandas Data Loading and Saving, NumPy 1D Arrays, Indexing, Slicing & Vector Operations | ✅ Completed |
 | Day 23 | NumPy Fundamentals, 1D and 2D Arrays, Vector Mathematics, Matrix Operations, Dot Product, Array Reshaping & Transposition | ✅ Completed |
 | Day 24 | API Fundamentals, Web Scraping, HTTP Requests, HTML Basics, DOM Structure, BeautifulSoup & Pandas read_html() | ✅ Completed |
+| Day 25 | Python File Handling, Creating Files, Writing Data, Writing Multiple Lines, File Modes & Appending Data | ✅ Completed |
+| Day 26 | Web Scraping, HTML Structure, HTML Tags & Attributes, DOM Tree, HTML Tables, HTTP Requests, BeautifulSoup & Pandas read_html() | ✅ Completed |
 
-**Total Learning Days Completed: 24**
+**Total Learning Days Completed: 26**
 
 
 More daily learning updates will be added continuously.
@@ -87,13 +89,15 @@ More daily learning updates will be added continuously.
 - Result: Passed.
 
 **Course 04 Learning Progress:**
-- Learned API fundamentals and real-world applications.
+- Learned Python file handling, including creating, opening, reading and writing files.
+- Practised writing multiple lines using lists and loops.
+- Understood file modes and appending data to existing files.
 - Studied web scraping concepts and the HTTP request process.
 - Explored HTML tags, attributes and document structure.
 - Learned HTML document trees and parent-child relationships.
 - Studied HTML tables and their structure.
 - Explored Requests and BeautifulSoup for webpage retrieval and HTML parsing.
-- Learned how Pandas read_html() extracts tables from webpages.
+- Learned how Pandas `read_html()` extracts tables from webpages.
 - Understood responsible web scraping practices.
 
 ## 🛠️ Skills & Technologies
@@ -154,6 +158,15 @@ More daily learning updates will be added continuously.
 - IBM Cognos Analytics
 - GitHub
 
+- Python File Handling
+- Reading and Writing Files
+- Web Scraping Concepts
+- HTML Structure and DOM
+- BeautifulSoup Fundamentals
+- HTTP Requests
+- Pandas read_html()
+
+  
 ## 🚀 My Career Goal
 
 My goal is to become a skilled Data Analyst who can work with data, identify meaningful insights, solve business problems, and support data-driven decisions.
