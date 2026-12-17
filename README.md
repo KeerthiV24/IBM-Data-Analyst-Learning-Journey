@@ -7,7 +7,7 @@ I am building practical skills in **Data Analytics, SQL, Python, Microsoft Excel
 This repository documents my daily learning progress, important concepts, practical exercises, Jupyter Notebook practice, and achievements as I work towards becoming a Data Analyst.
 
 ## 🎯 Learning Goals
-                             
+
 - Build strong foundations in Data Analytics.
 - Develop SQL and Python programming skills.
 - Improve Microsoft Excel skills.
@@ -43,12 +43,13 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 21 | Python Objects, Classes, Constructors, Attributes, Methods, `self` Keyword & Object Instantiation | ✅ Completed |
 | Day 22 | Python File Handling, Reading and Writing Files, Pandas Data Loading and Saving, NumPy 1D Arrays, Indexing, Slicing & Vector Operations | ✅ Completed |
 | Day 23 | NumPy Fundamentals, 1D and 2D Arrays, Vector Mathematics, Matrix Operations, Dot Product, Array Reshaping & Transposition | ✅ Completed |
-| Day 24 | API Fundamentals, Web Scraping, HTTP Requests, HTML Basics, DOM Structure, BeautifulSoup & Pandas read_html() | ✅ Completed |
+| Day 24 | API Fundamentals, HTTP Requests, JSON Data, HTML Basics, DOM Structure, BeautifulSoup & Pandas read_html() | ✅ Completed |
 | Day 25 | Python File Handling, Creating Files, Writing Data, Writing Multiple Lines, File Modes & Appending Data | ✅ Completed |
 | Day 26 | Web Scraping, HTML Structure, HTML Tags & Attributes, DOM Tree, HTML Tables, HTTP Requests, BeautifulSoup & Pandas read_html() | ✅ Completed |
+| Day 27 | Working with APIs, JokeAPI, RandomUser API, Fruityvice API, HTTP GET Requests, JSON Parsing & Pandas DataFrames | ✅ Completed |
+| Day 28 | Web Scraping in Data Science, BeautifulSoup, Scrapy, Selenium, Pandas read_html(), HTML Table Extraction & Data Cleaning | ✅ Completed |
 
-**Total Learning Days Completed: 26**
-
+**Total Learning Days Completed: 28**
 
 More daily learning updates will be added continuously.
 
@@ -89,16 +90,23 @@ More daily learning updates will be added continuously.
 - Result: Passed.
 
 **Course 04 Learning Progress:**
-- Learned Python file handling, including creating, opening, reading and writing files.
-- Practised writing multiple lines using lists and loops.
-- Understood file modes and appending data to existing files.
-- Studied web scraping concepts and the HTTP request process.
-- Explored HTML tags, attributes and document structure.
-- Learned HTML document trees and parent-child relationships.
-- Studied HTML tables and their structure.
-- Explored Requests and BeautifulSoup for webpage retrieval and HTML parsing.
-- Learned how Pandas `read_html()` extracts tables from webpages.
-- Understood responsible web scraping practices.
+
+- Learned Python fundamentals, data structures, functions, exception handling and object-oriented programming.
+- Practised Python file handling, including creating, reading and writing files.
+- Worked with Pandas and NumPy for data manipulation and numerical operations.
+- Learned API fundamentals and HTTP GET requests.
+- Practised retrieving API data using Python Requests.
+- Explored JokeAPI for retrieving random jokes.
+- Practised RandomUser API using the RandomUser Python library.
+- Explored Fruityvice API using Python Requests.
+- Learned JSON parsing using Python's `json` module.
+- Converted JSON API responses into Pandas DataFrames.
+- Studied web scraping concepts and HTML document structure.
+- Learned HTML tags, attributes, parent-child relationships and DOM trees.
+- Explored BeautifulSoup, Scrapy and Selenium for web scraping.
+- Practised extracting HTML tables using Pandas `read_html()`.
+- Understood the limitations of HTML table extraction and the importance of data cleaning.
+- Learned responsible web scraping practices.
 
 ## 🛠️ Skills & Technologies
 
@@ -110,7 +118,7 @@ More daily learning updates will be added continuously.
 - Data Preparation
 - API Fundamentals
 - Web Scraping Concepts
-- HTML Basics
+- HTML Basics and DOM Structure
 - BeautifulSoup Fundamentals
 - Pandas HTML Table Extraction
 
@@ -135,13 +143,17 @@ More daily learning updates will be added continuously.
 - Dictionaries and Sets
 - Exception Handling
 - Python Functions and Variable Scope
+- Object-Oriented Programming
+- File Handling
 - Pandas and NumPy – Learning
 - DBMS and RDBMS
 - NoSQL Fundamentals
 - NumPy Arrays
 - Vector and Matrix Mathematics
-- NumPy Array Operations
 - Matrix Multiplication and Dot Product
+- JSON Data Handling
+- API Data Extraction
+- HTTP Requests
 
 **Data Analytics Concepts**
 - ETL and Data Warehousing
@@ -150,23 +162,23 @@ More daily learning updates will be added continuously.
 - Hadoop and HDFS
 - Data Storytelling
 
-**Tools**
+**Tools & Technologies**
 - Microsoft Excel
+- Python
+- SQL
 - Jupyter Notebook
+- Google Colab
+- Pandas
+- NumPy
+- Requests
+- BeautifulSoup
+- Scrapy
+- Selenium
 - Tableau
 - Power BI
 - IBM Cognos Analytics
 - GitHub
 
-- Python File Handling
-- Reading and Writing Files
-- Web Scraping Concepts
-- HTML Structure and DOM
-- BeautifulSoup Fundamentals
-- HTTP Requests
-- Pandas read_html()
-
-  
 ## 🚀 My Career Goal
 
 My goal is to become a skilled Data Analyst who can work with data, identify meaningful insights, solve business problems, and support data-driven decisions.
