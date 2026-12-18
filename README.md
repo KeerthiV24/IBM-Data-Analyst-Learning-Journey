@@ -48,8 +48,9 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 26 | Web Scraping, HTML Structure, HTML Tags & Attributes, DOM Tree, HTML Tables, HTTP Requests, BeautifulSoup & Pandas read_html() | ✅ Completed |
 | Day 27 | Working with APIs, JokeAPI, RandomUser API, Fruityvice API, HTTP GET Requests, JSON Parsing & Pandas DataFrames | ✅ Completed |
 | Day 28 | Web Scraping in Data Science, BeautifulSoup, Scrapy, Selenium, Pandas read_html(), HTML Table Extraction & Data Cleaning | ✅ Completed |
+| Day 29 | Data Engineering, ETL Process, CSV, JSON, XLSX, XML, Binary Files, Pandas Data Transformation, Diabetes Dataset Analysis & Data Visualization | ✅ Completed |
 
-**Total Learning Days Completed: 28**
+**Total Learning Days Completed: 29**
 
 More daily learning updates will be added continuously.
 
@@ -107,6 +108,15 @@ More daily learning updates will be added continuously.
 - Practised extracting HTML tables using Pandas `read_html()`.
 - Understood the limitations of HTML table extraction and the importance of data cleaning.
 - Learned responsible web scraping practices.
+- Data Engineering Fundamentals
+- ETL Process
+- CSV, JSON, XLSX and XML Handling
+- Pandas Data Transformation
+- XML Parsing
+- Exploratory Data Analysis (EDA)
+- Missing Value Detection
+- Statistical Summary
+- Matplotlib and Seaborn Visualization
 
 ## 🛠️ Skills & Technologies
 
