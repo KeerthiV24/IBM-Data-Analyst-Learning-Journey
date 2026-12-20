@@ -49,8 +49,9 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 27 | Working with APIs, JokeAPI, RandomUser API, Fruityvice API, HTTP GET Requests, JSON Parsing & Pandas DataFrames | ✅ Completed |
 | Day 28 | Web Scraping in Data Science, BeautifulSoup, Scrapy, Selenium, Pandas read_html(), HTML Table Extraction & Data Cleaning | ✅ Completed |
 | Day 29 | Data Engineering, ETL Process, CSV, JSON, XLSX, XML, Binary Files, Pandas Data Transformation, Diabetes Dataset Analysis & Data Visualization | ✅ Completed |
+| Day 30 | Course 4 Completion – Python for Data Science & AI, APIs, REST APIs, HTTP Requests, Web Scraping, BeautifulSoup, Pandas & Data Collection | 🏆 Completed |
 
-**Total Learning Days Completed: 29**
+**Total Learning Days Completed: 30**
 
 More daily learning updates will be added continuously.
 
@@ -59,38 +60,44 @@ More daily learning updates will be added continuously.
 | Details | Progress |
 |---|---:|
 | Total Courses | 11 |
-| Completed Courses | 3 |
-| Courses In Progress | 1 |
+| Completed Courses | 4 |
+| Courses In Progress | 0 |
 | Remaining Courses | 7 |
-| Certificate Progress | 27.27% |
+| Certificate Progress | 36.36% |
 
 ### Completed Courses
 
 - ✅ Course 01 – Data Analytics Foundations: Turn Data into Insights
 - ✅ Course 02 – Excel for Data Analysis: Essential Skills & Techniques
 - ✅ Course 03 – Data Visualization and Dashboards with Excel and Cognos
+- 🏆 Course 04 – Python for Data Science & AI: Hands-on Development
 
 ### Current Course
 
-- 🔄 Course 04 – Python for Data Science & AI: Hands-on Development
+- Preparing to start Course 05.
 
-**Course 01 Achievement:**
+### Course 01 Achievement
+
 - Completed nine graded quizzes.
 - Completed the AI-graded final project.
 - Final project score: 80%.
 
-**Course 02 Achievement:**
+### Course 02 Achievement
+
 - Completed six graded quizzes.
 - Completed the AI-graded final project.
 - Final project score: 84.62%.
 
-**Course 03 Achievement:**
+### Course 03 Achievement
+
 - Worked on the final project: Analysing Car Sales and Profits for Each Dealer.
 - Practised Excel visualizations and dashboard development.
 - Final project assessment score: 72% (18/25).
 - Result: Passed.
 
-**Course 04 Learning Progress:**
+### Course 04 Achievement
+
+**Python for Data Science & AI: Hands-on Development – Successfully Completed ✅**
 
 - Learned Python fundamentals, data structures, functions, exception handling and object-oriented programming.
 - Practised Python file handling, including creating, reading and writing files.
@@ -102,25 +109,23 @@ More daily learning updates will be added continuously.
 - Explored Fruityvice API using Python Requests.
 - Learned JSON parsing using Python's `json` module.
 - Converted JSON API responses into Pandas DataFrames.
+- Studied REST APIs, HTTP methods and request-response communication.
 - Studied web scraping concepts and HTML document structure.
 - Learned HTML tags, attributes, parent-child relationships and DOM trees.
 - Explored BeautifulSoup, Scrapy and Selenium for web scraping.
 - Practised extracting HTML tables using Pandas `read_html()`.
 - Understood the limitations of HTML table extraction and the importance of data cleaning.
 - Learned responsible web scraping practices.
-- Data Engineering Fundamentals
-- ETL Process
-- CSV, JSON, XLSX and XML Handling
-- Pandas Data Transformation
-- XML Parsing
-- Exploratory Data Analysis (EDA)
-- Missing Value Detection
-- Statistical Summary
-- Matplotlib and Seaborn Visualization
+- Studied Data Engineering fundamentals and the ETL process.
+- Worked with CSV, JSON, XLSX and XML file formats.
+- Practised Pandas data transformation and XML parsing.
+- Explored Exploratory Data Analysis (EDA), missing value detection and statistical summaries.
+- Learned data visualization using Matplotlib and Seaborn.
 
 ## 🛠️ Skills & Technologies
 
 **Data Analysis**
+
 - Data Cleaning and Data Wrangling
 - Statistical Analysis
 - Data Mining Fundamentals
@@ -131,8 +136,11 @@ More daily learning updates will be added continuously.
 - HTML Basics and DOM Structure
 - BeautifulSoup Fundamentals
 - Pandas HTML Table Extraction
+- Exploratory Data Analysis (EDA)
+- ETL Fundamentals
 
 **Microsoft Excel**
+
 - Excel Formulas and Functions
 - IF, COUNTIF, COUNTIFS
 - SUMIF and SUMIFS
@@ -145,6 +153,7 @@ More daily learning updates will be added continuously.
 - Dashboard Fundamentals
 
 **Programming & Databases**
+
 - SQL
 - Python Fundamentals
 - Python Data Types and Variables
@@ -166,13 +175,17 @@ More daily learning updates will be added continuously.
 - HTTP Requests
 
 **Data Analytics Concepts**
+
 - ETL and Data Warehousing
 - OLTP and OLAP
 - Big Data Fundamentals
 - Hadoop and HDFS
 - Data Storytelling
+- Data Collection
+- Exploratory Data Analysis
 
 **Tools & Technologies**
+
 - Microsoft Excel
 - Python
 - SQL
