@@ -50,8 +50,9 @@ This repository documents my daily learning progress, important concepts, practi
 | Day 28 | Web Scraping in Data Science, BeautifulSoup, Scrapy, Selenium, Pandas read_html(), HTML Table Extraction & Data Cleaning | ✅ Completed |
 | Day 29 | Data Engineering, ETL Process, CSV, JSON, XLSX, XML, Binary Files, Pandas Data Transformation, Diabetes Dataset Analysis & Data Visualization | ✅ Completed |
 | Day 30 | Course 4 Completion – Python for Data Science & AI, APIs, REST APIs, HTTP Requests, Web Scraping, BeautifulSoup, Pandas & Data Collection | 🏆 Completed |
+| Day 31 | Data Collection, Web Scraping and Stock Data | ✅ Completed |
 
-**Total Learning Days Completed: 30**
+**Total Learning Days Completed: 31**
 
 More daily learning updates will be added continuously.
 
@@ -61,8 +62,8 @@ More daily learning updates will be added continuously.
 |---|---:|
 | Total Courses | 11 |
 | Completed Courses | 4 |
-| Courses In Progress | 0 |
-| Remaining Courses | 7 |
+| Courses In Progress | 1 |
+| Remaining Courses | 6 |
 | Certificate Progress | 36.36% |
 
 ### Completed Courses
