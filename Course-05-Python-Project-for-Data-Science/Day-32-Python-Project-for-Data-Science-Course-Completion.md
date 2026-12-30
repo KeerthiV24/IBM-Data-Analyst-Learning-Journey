@@ -221,6 +221,12 @@ Successfully completed Course 05 – Python Project for Data Science, including 
 **Day 32 Status:** Completed ✅  
 **Course 05 Status:** Completed 🎉
 
+## Project Assessment Score
+
+Successfully completed Course 05 with a 90% assessment score.
+
+<img width="1200" height="800" alt="Screenshot (275)" src="https://github.com/user-attachments/assets/4b232b72-9fcb-483d-be8d-1e97ad7bdad8" />
+
 ---
 
 **Next Step:** Continue with Course 06 of the IBM Data Analyst Professional Certificate.
